@@ -38,7 +38,7 @@ Pausa cualquier tutorial, charla o presentación en YouTube, pulsa tu atajo glob
 ### 2. Copiar texto de documentos bloqueados, imágenes y tablas
 Funciona igual sobre PDFs protegidos contra copia, capturas de pantalla, presentaciones o tablas bloqueadas de Excel/Sheets, conservando el formato en **Texto plano**, **Markdown**, **Excel (TSV)** o **CSV**.
 
-![Inspector flotante Quick Look de SnapText](assets/01-captura-web-quicklook.png)
+![Captura de hoja Excel protegida en solo lectura con SnapText](assets/excel-locked-showcase.jpg)
 
 ---
 
