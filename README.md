@@ -19,11 +19,11 @@
 
 ## Dos ediciones diseñadas para cada necesidad
 
-| Característica | **SnapText Desktop (Windows)** | **SnapText Extensión (Chrome / Edge / Brave)** |
+| Característica | **SnapText Desktop (Windows)** | **SnapText Extensión (Chrome / Edge / Brave / Firefox / Safari)** |
 | :--- | :--- | :--- |
 | **Dónde captura** | **En todo Windows**: vídeos (YouTube, VLC, Teams), imágenes, PDFs bloqueados, programas de escritorio, ERPs, juegos o navegador | Dentro de **pestañas web**, o en ventanas externas mediante *SnapText Studio* / portapapeles (`Ctrl + V`) |
-| **Activación** | **Atajo global directo** (`Alt + Shift + S` o atajo personalizado) desde cualquier programa sin abrir el navegador | Manteniendo una tecla + arrastrar clic izquierdo en web, o desde el icono de la extensión |
-| **Instalación** | **Portable sin instalador** (no requiere permisos de administrador) | Instalación en 1 clic desde Chrome Web Store |
+| **Activación** | **Atajo global directo** (`Alt + Shift + S` o atajo personalizado) desde cualquier programa sin abrir el navegador | Manteniendo una tecla o combinación (ej. `Alt + C`) + arrastrar clic izquierdo en web, o desde el icono de la extensión |
+| **Instalación** | **Portable sin instalador** (no requiere permisos de administrador) | Instalación en 1 clic desde **Chrome Web Store** (Chrome, Edge, Brave); compilación multi-navegador también compatible con **Firefox** y **Safari** |
 | **Privacidad** | **100 % local y offline** (motor OCR integrado) | **100 % local y offline** (Tesseract WebAssembly) |
 
 ---
