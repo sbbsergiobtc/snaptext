@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SnapText — Copia cualquier texto visible en tu pantalla (100 % local)</title>
+  <meta name="description" content="Copia, pega y edita texto desde vídeos de YouTube, imágenes, PDFs bloqueados, programas de Windows o tablas. 100 % local y privado." />
+  <link rel="icon" type="image/png" href="assets/icon-128.png" />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --surface: #ffffff;
+      --text: #1d1d1f;
+      --text-2: #6e6e73;
+      --border: rgba(0, 0, 0, 0.08);
+      --grad: linear-gradient(180deg, #0a8aff 0%, #0066d6 100%);
+      --grad-hover: linear-gradient(180deg, #1b95ff 0%, #0073ec 100%);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI Variable", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 48px 24px 72px; }
+    .hero { text-align: center; padding: 24px 0 44px; }
+    .logo { width: 88px; height: 88px; margin: 0 auto 18px; display: block; filter: drop-shadow(0 12px 24px rgba(0, 102, 214, 0.24)); }
+    h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 14px; }
+    .lead { font-size: 18px; color: var(--text-2); max-width: 680px; margin: 0 auto 28px; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px; border-radius: 999px; font-size: 15px; font-weight: 600;
+      text-decoration: none; transition: transform 120ms ease, opacity 120ms ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--grad); color: #fff; box-shadow: 0 8px 22px rgba(0, 102, 214, 0.28); }
+    .btn-primary:hover { background: var(--grad-hover); }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: #fafafa; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin: 28px 0 44px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 24px; box-shadow: 0 4px 18px rgba(0, 0, 0, 0.03);
+    }
+    .badge {
+      display: inline-block; font-size: 11.5px; font-weight: 600; padding: 3px 10px;
+      border-radius: 999px; background: rgba(10, 132, 255, 0.12); color: #0066d6; margin-bottom: 10px;
+    }
+    .card h2 { font-size: 20px; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .card p, .card li { font-size: 14.5px; color: var(--text-2); }
+    .card ul { margin-top: 10px; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; }
+
+    .showcase { margin-top: 16px; display: flex; flex-direction: column; gap: 28px; }
+    .shot-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      overflow: hidden; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.05);
+    }
+    .shot-card img { width: 100%; display: block; }
+    .shot-caption { padding: 16px 22px; }
+    .shot-caption h3 { font-size: 16.5px; margin-bottom: 4px; }
+    .shot-caption p { font-size: 14px; color: var(--text-2); }
+
+    footer { text-align: center; margin-top: 52px; font-size: 13px; color: var(--text-2); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <img class="logo" src="assets/snaptext-logo.svg" alt="SnapText" />
+      <h1>SnapText</h1>
+      <p class="lead">
+        Copia, pega y edita al instante cualquier carácter que aparezca en tu pantalla:
+        <strong>vídeos de YouTube</strong>, <strong>imágenes</strong>, <strong>PDFs bloqueados</strong>,
+        <strong>programas de escritorio</strong> o <strong>tablas</strong>. Todo procesado <strong>100 % en local</strong>.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/sbbsergiobtc/snaptext/releases/latest">
+          Descargar SnapText Desktop (Windows)
+        </a>
+        <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/snaptext/fgfeiljjankikfnlbobakchiinmondja">
+          Instalar Extensión para Chrome
+        </a>
+      </div>
+    </section>
+
+    <section class="grid-2">
+      <article class="card">
+        <span class="badge">Aplicación de escritorio · Windows</span>
+        <h2>SnapText Desktop</h2>
+        <p>Captura directamente cualquier zona de tu pantalla con un atajo global, sin abrir el navegador ni diálogos de compartir pantalla.</p>
+        <ul>
+          <li>Ideal para texto en <strong>vídeos de YouTube</strong>, PDFs protegidos, imágenes y apps nativas.</li>
+          <li>Atajo global personalizable (<code>Alt + Shift + S</code> o <code>F8</code>).</li>
+          <li>Portable, sin instalador y 100 % offline.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <span class="badge">Extensión de navegador · Chrome Web Store</span>
+        <h2>SnapText Extensión</h2>
+        <p>Mantén pulsada una tecla y arrastra el ratón sobre cualquier web para extraer texto limpio al portapapeles en segundos.</p>
+        <ul>
+          <li>Funciona al instante en páginas web, imágenes y documentos en el navegador.</li>
+          <li>Incluye <strong>SnapText Studio</strong> para pegar recortes (<code>Ctrl + V</code>).</li>
+          <li>Salida en Texto plano, Markdown, Excel (TSV) o CSV.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="showcase">
+      <div class="shot-card">
+        <img src="assets/youtube-ocr-showcase.jpg" alt="Copia texto directamente desde un vídeo de YouTube con SnapText Desktop" />
+        <div class="shot-caption">
+          <h3>Copia texto de vídeos pausados (YouTube, clases, tutoriales)</h3>
+          <p>Selecciona cualquier fragmento dentro del reproductor de vídeo y obtén el texto editable al instante.</p>
+        </div>
+      </div>
+      <div class="shot-card">
+        <img src="assets/01-captura-web-quicklook.png" alt="Inspector flotante Quick Look de SnapText" />
+        <div class="shot-caption">
+          <h3>Inspector flotante rápido y soporte inteligente para tablas</h3>
+          <p>Cambia entre Texto, Markdown, Excel o CSV en un clic, con copia automática al portapapeles.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      SnapText · Procesamiento 100 % local y privado · <a href="https://github.com/sbbsergiobtc/snaptext/releases/latest" style="color:#0066d6;text-decoration:none;">Descargas oficiales</a>
+    </footer>
+  </div>
+</body>
+</html>
