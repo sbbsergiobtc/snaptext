@@ -24,7 +24,7 @@
 | **Dónde captura** | **En todo Windows**: vídeos (YouTube, VLC, Teams), imágenes, PDFs bloqueados, programas de escritorio, ERPs, juegos o navegador | Dentro de **pestañas web**, o en ventanas externas mediante *SnapText Studio* / portapapeles (`Ctrl + V`) |
 | **Activación** | **Atajo global directo** (`Alt + Shift + S` o atajo personalizado) desde cualquier programa sin abrir el navegador | Manteniendo una tecla o combinación (ej. `Alt + C`) + arrastrar clic izquierdo en web, o desde el icono de la extensión |
 | **Instalación** | **Portable sin instalador** (no requiere permisos de administrador) | Instalación en 1 clic desde **Chrome Web Store** (Chrome, Edge, Brave); compilación multi-navegador también compatible con **Firefox** y **Safari** |
-| **Privacidad** | **100 % local y offline** (motor OCR integrado) | **100 % local y offline** (Tesseract WebAssembly) |
+| **Privacidad** | **100 % local y offline** (motor OCR integrado, ventanas con `sandbox` y modo privado **No guardar historial**) | **100 % local y offline** (Tesseract WebAssembly, modo privado **No guardar historial** y clave de IA opcional solo en almacenamiento local) |
 
 ---
 
@@ -60,6 +60,6 @@ También puedes seleccionar únicamente las líneas que te interesan dentro de u
 2. Descarga **`SnapText.exe`** (ejecutable único portable) o **`SnapText-Desktop-v1.0.0-win-x64.zip`** (carpeta descomprimida recomendada en equipos corporativos).
 3. Ábrelo y pulsa **`Alt + Shift + S`** (o tu atajo personalizado) en cualquier pantalla para capturar al instante.
 
-> 💡 **Recomendación en el primer inicio:** activa el interruptor **Iniciar automáticamente con Windows** dentro de *Preferencias*. De este modo, SnapText arrancará silenciosamente en segundo plano junto al reloj cada vez que enciendas el ordenador, dejando tu atajo global siempre disponible al instante sin tener que abrir el programa manualmente cada día.
+> 💡 **Recomendación en el primer inicio:** activa el interruptor **Iniciar automáticamente con Windows** dentro de *Preferencias*. De este modo, SnapText arrancará silenciosamente en segundo plano junto al reloj cada vez que enciendas el ordenador, dejando tu atajo global siempre disponible al instante sin tener que abrir el programa manualmente cada día. Si trabajas con documentos confidenciales, también puedes activar **No guardar historial** (modo privado) en *Preferencias*.
 
 > **Nota de Windows SmartScreen:** Al ser un ejecutable independiente sin firma digital corporativa, la primera vez Windows puede mostrar *"Windows protegió su PC"*; pulsa **Más información → Ejecutar de todas formas**.
