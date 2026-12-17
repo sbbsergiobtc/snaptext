@@ -48,4 +48,6 @@ Funciona igual sobre PDFs protegidos contra copia, capturas de pantalla, present
 2. Descarga **`SnapText.exe`** (ejecutable único portable) o **`SnapText-Desktop-v1.0.0-win-x64.zip`** (carpeta descomprimida recomendada en equipos corporativos).
 3. Ábrelo y pulsa **`Alt + Shift + S`** (o **`F8`**) en cualquier pantalla para capturar al instante.
 
+> 💡 **Recomendación en el primer inicio:** activa el interruptor **Iniciar automáticamente con Windows** dentro de *Preferencias*. De este modo, SnapText arrancará silenciosamente en segundo plano junto al reloj cada vez que enciendas el ordenador, dejando tu atajo global siempre disponible al instante sin tener que abrir el programa manualmente cada día.
+
 > **Nota de Windows SmartScreen:** Al ser un ejecutable independiente sin firma digital corporativa, la primera vez Windows puede mostrar *"Windows protegió su PC"*; pulsa **Más información → Ejecutar de todas formas**.
