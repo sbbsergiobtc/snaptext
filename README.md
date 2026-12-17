@@ -35,10 +35,22 @@ Pausa cualquier tutorial, charla o presentación en YouTube, pulsa tu atajo glob
 
 ![Captura de texto desde un vídeo de YouTube con SnapText Desktop](assets/youtube-ocr-showcase.jpg)
 
-### 2. Copiar texto de documentos bloqueados, imágenes y tablas
-Funciona igual sobre PDFs protegidos contra copia, capturas de pantalla, presentaciones o tablas bloqueadas de Excel/Sheets, conservando el formato en **Texto plano**, **Markdown**, **Excel (TSV)** o **CSV**.
+### 2. Copiar datos de documentos y hojas bloqueadas en distintos formatos
+Funciona incluso sobre hojas de Excel o Google Sheets protegidas contra copia (`Solo lectura`), permitiéndote elegir al instante entre **Markdown**, **Vista previa en tabla**, **Excel (TSV)**, **CSV** o **Texto**:
 
-![Captura de hoja Excel protegida en solo lectura con SnapText](assets/excel-locked-showcase.jpg)
+- **Formato Markdown:**
+![Excel protegido extraído en formato Markdown](assets/excel-locked-showcase.jpg)
+
+- **Formato Vista previa en tabla:**
+![Excel protegido en formato Vista previa](assets/excel-locked-vista.jpg)
+
+- **Formato Texto plano / tabulado:**
+![Excel protegido en formato Texto](assets/excel-locked-texto.jpg)
+
+### 3. Extraer solo una parte del texto dentro de cualquier imagen
+También puedes seleccionar únicamente las líneas que te interesan dentro de una foto, cartel o documento en imagen y copiarlas directamente en formato **Texto**:
+
+![Extraer parte del texto de una imagen en formato Texto](assets/image-partial-text-showcase.jpg)
 
 ---
 
