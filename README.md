@@ -22,7 +22,7 @@
 | Característica | **SnapText Desktop (Windows)** | **SnapText Extensión (Chrome / Edge / Brave)** |
 | :--- | :--- | :--- |
 | **Dónde captura** | **En todo Windows**: vídeos (YouTube, VLC, Teams), imágenes, PDFs bloqueados, programas de escritorio, ERPs, juegos o navegador | Dentro de **pestañas web**, o en ventanas externas mediante *SnapText Studio* / portapapeles (`Ctrl + V`) |
-| **Activación** | **Atajo global directo** (`Alt + Shift + S` o `F8`) desde cualquier programa sin abrir el navegador | Manteniendo una tecla + arrastrar clic izquierdo en web, o desde el icono de la extensión |
+| **Activación** | **Atajo global directo** (`Alt + Shift + S` o atajo personalizado) desde cualquier programa sin abrir el navegador | Manteniendo una tecla + arrastrar clic izquierdo en web, o desde el icono de la extensión |
 | **Instalación** | **Portable sin instalador** (no requiere permisos de administrador) | Instalación en 1 clic desde Chrome Web Store |
 | **Privacidad** | **100 % local y offline** (motor OCR integrado) | **100 % local y offline** (Tesseract WebAssembly) |
 
@@ -46,7 +46,7 @@ Funciona igual sobre PDFs protegidos contra copia, capturas de pantalla, present
 
 1. Ve a la sección **[Releases](https://github.com/sbbsergiobtc/snaptext/releases/latest)**.
 2. Descarga **`SnapText.exe`** (ejecutable único portable) o **`SnapText-Desktop-v1.0.0-win-x64.zip`** (carpeta descomprimida recomendada en equipos corporativos).
-3. Ábrelo y pulsa **`Alt + Shift + S`** (o **`F8`**) en cualquier pantalla para capturar al instante.
+3. Ábrelo y pulsa **`Alt + Shift + S`** (o tu atajo personalizado) en cualquier pantalla para capturar al instante.
 
 > 💡 **Recomendación en el primer inicio:** activa el interruptor **Iniciar automáticamente con Windows** dentro de *Preferencias*. De este modo, SnapText arrancará silenciosamente en segundo plano junto al reloj cada vez que enciendas el ordenador, dejando tu atajo global siempre disponible al instante sin tener que abrir el programa manualmente cada día.
 
