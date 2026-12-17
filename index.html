@@ -24,8 +24,18 @@
       line-height: 1.5;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 1020px; margin: 0 auto; padding: 48px 24px 72px; }
-    .hero { text-align: center; padding: 24px 0 44px; }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 28px 24px 72px; }
+    .topbar { display: flex; justify-content: flex-end; margin-bottom: 12px; }
+    .lang-switch {
+      display: inline-flex; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 999px; padding: 3px; gap: 2px;
+    }
+    .lang-btn {
+      border: none; background: transparent; color: var(--text-2); font-size: 12.5px;
+      font-weight: 600; padding: 5px 12px; border-radius: 999px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--grad); color: #fff; }
+    .hero { text-align: center; padding: 14px 0 44px; }
     .logo { width: 88px; height: 88px; margin: 0 auto 18px; display: block; filter: drop-shadow(0 12px 24px rgba(0, 102, 214, 0.24)); }
     h1 { font-size: clamp(32px, 5vw, 48px); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 14px; }
     .lead { font-size: 18px; color: var(--text-2); max-width: 680px; margin: 0 auto 28px; }
@@ -69,19 +79,26 @@
 </head>
 <body>
   <div class="wrap">
+    <div class="topbar">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-set-lang="es">ES</button>
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+      </div>
+    </div>
+
     <section class="hero">
       <img class="logo" src="assets/snaptext-logo.svg" alt="SnapText" />
       <h1>SnapText</h1>
-      <p class="lead">
+      <p class="lead" data-i18n-html="lead">
         Copia, pega y edita al instante cualquier carácter que aparezca en tu pantalla:
         <strong>vídeos de YouTube</strong>, <strong>imágenes</strong>, <strong>PDFs bloqueados</strong>,
         <strong>programas de escritorio</strong> o <strong>tablas</strong>. Todo procesado <strong>100 % en local</strong>.
       </p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/sbbsergiobtc/snaptext/releases/latest">
+        <a class="btn btn-primary" href="https://github.com/sbbsergiobtc/snaptext/releases/latest" data-i18n="ctaDesktop">
           Descargar SnapText Desktop (Windows)
         </a>
-        <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/snaptext/fgfeiljjankikfnlbobakchiinmondja">
+        <a class="btn btn-secondary" href="https://chromewebstore.google.com/detail/snaptext/fgfeiljjankikfnlbobakchiinmondja" data-i18n="ctaExt">
           Instalar Extensión para Chrome
         </a>
       </div>
@@ -89,69 +106,155 @@
 
     <section class="grid-2">
       <article class="card">
-        <span class="badge">Aplicación de escritorio · Windows</span>
+        <span class="badge" data-i18n="deskBadge">Aplicación de escritorio · Windows</span>
         <h2>SnapText Desktop</h2>
-        <p>Captura directamente cualquier zona de tu pantalla con un atajo global, sin abrir el navegador ni diálogos de compartir pantalla.</p>
+        <p data-i18n="deskLead">Captura directamente cualquier zona de tu pantalla con un atajo global, sin abrir el navegador ni diálogos de compartir pantalla.</p>
         <ul>
-          <li>Ideal para texto en <strong>vídeos de YouTube</strong>, PDFs protegidos, imágenes y apps nativas.</li>
-          <li>Atajo global personalizable (<code>Alt + Shift + S</code> o atajo personalizado).</li>
-          <li>Portable, sin instalador, 100 % offline y con <strong>modo privado («No guardar historial»)</strong> para entornos corporativos.</li>
-          <li><strong>Consejo:</strong> activa <em>Iniciar con Windows</em> la primera vez para que arranque en segundo plano junto al reloj y tu atajo esté siempre listo sin abrir la app manualmente.</li>
+          <li data-i18n-html="deskLi1">Ideal para texto en <strong>vídeos de YouTube</strong>, PDFs protegidos, imágenes y apps nativas.</li>
+          <li data-i18n-html="deskLi2">Motor nativo <strong>Windows OCR</strong> (instantáneo) + Tesseract híbrido + Vision AI opcional.</li>
+          <li data-i18n-html="deskLi3">Portable, sin instalador, 100 % offline y con <strong>modo privado («No guardar historial»)</strong>.</li>
+          <li data-i18n-html="deskLi4"><strong>Consejo:</strong> activa <em>Iniciar con Windows</em> la primera vez para tener tu atajo global siempre listo en segundo plano.</li>
         </ul>
       </article>
       <article class="card">
-        <span class="badge">Extensión de navegador · Chrome Web Store</span>
-        <h2>SnapText Extensión</h2>
-        <p>Mantén pulsada una tecla o combinación (ej. <code>Alt + C</code>) y arrastra el ratón sobre cualquier web para extraer texto limpio en segundos.</p>
+        <span class="badge" data-i18n="extBadge">Extensión de navegador · Chrome Web Store</span>
+        <h2 data-i18n="extTitle">SnapText Extensión</h2>
+        <p data-i18n-html="extLead">Mantén pulsada una tecla o combinación (ej. <code>Alt + C</code>) y arrastra el ratón sobre cualquier web para extraer texto limpio en segundos.</p>
         <ul>
-          <li>Funciona al instante en páginas web, imágenes y documentos en el navegador (Chrome, Edge, Brave, Firefox y Safari).</li>
-          <li>Incluye <strong>SnapText Studio</strong> para pegar recortes (<code>Ctrl + V</code>) y <strong>modo privado («No guardar historial»)</strong>.</li>
-          <li>Salida en Texto plano, Markdown, Excel (TSV) o CSV.</li>
+          <li data-i18n="extLi1">Compatible con Chrome, Edge, Brave, Firefox y Safari (interfaz en Español e Inglés).</li>
+          <li data-i18n-html="extLi2">Incluye <strong>SnapText Studio</strong> para pegar recortes (<code>Ctrl + V</code>) y <strong>modo privado («No guardar historial»)</strong>.</li>
+          <li data-i18n="extLi3">OCR local de alta precisión (<code>tessdata_best</code>) con salida en Texto, Markdown, Excel (TSV) o CSV.</li>
         </ul>
       </article>
     </section>
 
     <section class="showcase">
       <div class="shot-card">
-        <img src="assets/youtube-ocr-showcase.jpg" alt="Copia texto directamente desde un vídeo de YouTube con SnapText Desktop" />
+        <img src="assets/youtube-ocr-showcase.jpg" alt="YouTube OCR" />
         <div class="shot-caption">
-          <h3>Copia texto de vídeos pausados (YouTube, clases, tutoriales)</h3>
-          <p>Selecciona cualquier fragmento dentro del reproductor de vídeo y obtén el texto editable al instante.</p>
+          <h3 data-i18n="s1Title">Copia texto de vídeos pausados (YouTube, clases, tutoriales)</h3>
+          <p data-i18n="s1Desc">Selecciona cualquier fragmento dentro del reproductor de vídeo y obtén el texto editable al instante.</p>
         </div>
       </div>
       <div class="shot-card">
-        <img src="assets/excel-locked-showcase.jpg" alt="Captura de hoja Excel protegida en solo lectura con SnapText (Markdown)" />
+        <img src="assets/excel-locked-showcase.jpg" alt="Protected Excel Markdown" />
         <div class="shot-caption">
-          <h3>Copia datos incluso desde hojas Excel o PDFs protegidos (Markdown)</h3>
-          <p>Selecciona cualquier área bloqueada contra copia y obtén al instante Markdown, Vista en tabla, Excel (TSV), CSV o Texto.</p>
+          <h3 data-i18n="s2Title">Copia datos incluso desde hojas Excel o PDFs protegidos (Markdown)</h3>
+          <p data-i18n="s2Desc">Selecciona cualquier área bloqueada contra copia y obtén al instante Markdown, Vista en tabla, Excel (TSV), CSV o Texto.</p>
         </div>
       </div>
       <div class="shot-card">
-        <img src="assets/excel-locked-vista.jpg" alt="Vista previa en tabla de hoja Excel protegida con SnapText" />
+        <img src="assets/excel-locked-vista.jpg" alt="Table Preview" />
         <div class="shot-caption">
-          <h3>Formato Vista previa en tabla</h3>
-          <p>Comprueba la estructura exacta de filas y columnas antes de pegar.</p>
+          <h3 data-i18n="s3Title">Formato Vista previa en tabla</h3>
+          <p data-i18n="s3Desc">Comprueba la estructura exacta de filas y columnas antes de pegar.</p>
         </div>
       </div>
       <div class="shot-card">
-        <img src="assets/excel-locked-texto.jpg" alt="Formato Texto de hoja Excel protegida con SnapText" />
+        <img src="assets/excel-locked-texto.jpg" alt="Plain Text Excel" />
         <div class="shot-caption">
-          <h3>Formato Texto listo para pegar en Excel o cualquier editor</h3>
-          <p>Cambia entre Markdown, Vista y Texto con un solo clic.</p>
+          <h3 data-i18n="s4Title">Formato Texto listo para pegar en Excel o cualquier editor</h3>
+          <p data-i18n="s4Desc">Cambia entre Markdown, Vista y Texto con un solo clic.</p>
         </div>
       </div>
       <div class="shot-card">
-        <img src="assets/image-partial-text-showcase.jpg" alt="Extraer parte del texto de una imagen en formato Texto" />
+        <img src="assets/image-partial-text-showcase.jpg" alt="Partial image text" />
         <div class="shot-caption">
-          <h3>Copia solo el fragmento que necesites de cualquier imagen</h3>
-          <p>Selecciona únicamente las líneas que quieras dentro de una imagen o documento y cópialas en formato Texto.</p>
+          <h3 data-i18n="s5Title">Copia solo el fragmento que necesites de cualquier imagen</h3>
+          <p data-i18n="s5Desc">Selecciona únicamente las líneas que quieras dentro de una imagen o documento y cópialas en formato Texto.</p>
         </div>
       </div>
     </section>
 
-    <footer>
+    <footer data-i18n-html="footer">
       SnapText · Procesamiento 100 % local y privado · <a href="https://github.com/sbbsergiobtc/snaptext/releases/latest" style="color:#0066d6;text-decoration:none;">Descargas oficiales</a>
     </footer>
   </div>
+
+  <script>
+    const DICT = {
+      es: {
+        title: 'SnapText — Copia cualquier texto visible en tu pantalla (100 % local)',
+        lead: 'Copia, pega y edita al instante cualquier carácter que aparezca en tu pantalla: <strong>vídeos de YouTube</strong>, <strong>imágenes</strong>, <strong>PDFs bloqueados</strong>, <strong>programas de escritorio</strong> o <strong>tablas</strong>. Todo procesado <strong>100 % en local</strong>.',
+        ctaDesktop: 'Descargar SnapText Desktop (Windows)',
+        ctaExt: 'Instalar Extensión para Chrome',
+        deskBadge: 'Aplicación de escritorio · Windows',
+        deskLead: 'Captura directamente cualquier zona de tu pantalla con un atajo global, sin abrir el navegador ni diálogos de compartir pantalla.',
+        deskLi1: 'Ideal para texto en <strong>vídeos de YouTube</strong>, PDFs protegidos, imágenes y apps nativas.',
+        deskLi2: 'Motor nativo <strong>Windows OCR</strong> (instantáneo) + Tesseract híbrido + Vision AI opcional.',
+        deskLi3: 'Portable, sin instalador, 100 % offline y con <strong>modo privado («No guardar historial»)</strong>.',
+        deskLi4: '<strong>Consejo:</strong> activa <em>Iniciar con Windows</em> la primera vez para tener tu atajo global siempre listo en segundo plano.',
+        extBadge: 'Extensión de navegador · Chrome Web Store',
+        extTitle: 'SnapText Extensión',
+        extLead: 'Mantén pulsada una tecla o combinación (ej. <code>Alt + C</code>) y arrastra el ratón sobre cualquier web para extraer texto limpio en segundos.',
+        extLi1: 'Compatible con Chrome, Edge, Brave, Firefox y Safari (interfaz en Español e Inglés).',
+        extLi2: 'Incluye <strong>SnapText Studio</strong> para pegar recortes (<code>Ctrl + V</code>) y <strong>modo privado («No guardar historial»)</strong>.',
+        extLi3: 'OCR local de alta precisión (<code>tessdata_best</code>) con salida en Texto, Markdown, Excel (TSV) o CSV.',
+        s1Title: 'Copia texto de vídeos pausados (YouTube, clases, tutoriales)',
+        s1Desc: 'Selecciona cualquier fragmento dentro del reproductor de vídeo y obtén el texto editable al instante.',
+        s2Title: 'Copia datos incluso desde hojas Excel o PDFs protegidos (Markdown)',
+        s2Desc: 'Selecciona cualquier área bloqueada contra copia y obtén al instante Markdown, Vista en tabla, Excel (TSV), CSV o Texto.',
+        s3Title: 'Formato Vista previa en tabla',
+        s3Desc: 'Comprueba la estructura exacta de filas y columnas antes de pegar.',
+        s4Title: 'Formato Texto listo para pegar en Excel o cualquier editor',
+        s4Desc: 'Cambia entre Markdown, Vista y Texto con un solo clic.',
+        s5Title: 'Copia solo el fragmento que necesites de cualquier imagen',
+        s5Desc: 'Selecciona únicamente las líneas que quieras dentro de una imagen o documento y cópialas en formato Texto.',
+        footer: 'SnapText · Procesamiento 100 % local y privado · <a href="https://github.com/sbbsergiobtc/snaptext/releases/latest" style="color:#0066d6;text-decoration:none;">Descargas oficiales</a>'
+      },
+      en: {
+        title: 'SnapText — Copy any visible text on your screen (100% local)',
+        lead: 'Instantly copy, paste, and edit any text visible on your screen: <strong>YouTube videos</strong>, <strong>images</strong>, <strong>locked PDFs</strong>, <strong>desktop apps</strong>, or <strong>spreadsheets</strong>. Everything runs <strong>100% locally</strong>.',
+        ctaDesktop: 'Download SnapText Desktop (Windows)',
+        ctaExt: 'Install Chrome Extension',
+        deskBadge: 'Desktop App · Windows',
+        deskLead: 'Capture any region of your screen directly with a global shortcut, without opening the browser or screen-sharing prompts.',
+        deskLi1: 'Built for text inside <strong>YouTube videos</strong>, protected PDFs, images, and native Windows apps.',
+        deskLi2: 'Native <strong>Windows OCR</strong> (instant speed) + hybrid Tesseract table rescue + optional Vision AI.',
+        deskLi3: 'Portable, no installer required, 100% offline, with <strong>privacy mode (“Do not save history”)</strong>.',
+        deskLi4: '<strong>Tip:</strong> enable <em>Start with Windows</em> on first launch so your global shortcut stays ready in the system tray.',
+        extBadge: 'Browser Extension · Chrome Web Store',
+        extTitle: 'SnapText Extension',
+        extLead: 'Hold a key or custom shortcut (e.g. <code>Alt + C</code>) and drag across any webpage to extract clean text and tables in seconds.',
+        extLi1: 'Supports Chrome, Edge, Brave, Firefox, and Safari (English & Spanish UI).',
+        extLi2: 'Includes <strong>SnapText Studio</strong> for pasting snips (<code>Ctrl + V</code>) and <strong>privacy mode (“Do not save history”)</strong>.',
+        extLi3: 'High-accuracy local OCR (<code>tessdata_best</code>) exporting to Plain Text, Markdown, Excel (TSV), or CSV.',
+        s1Title: 'Copy text from paused videos (YouTube, courses, tutorials)',
+        s1Desc: 'Drag over any frame inside a video player and get editable text in seconds.',
+        s2Title: 'Copy data from locked Excel sheets or PDFs (Markdown)',
+        s2Desc: 'Select read-only cells and instantly switch between Markdown, Table Preview, Excel (TSV), CSV, or Plain Text.',
+        s3Title: 'Table Preview format',
+        s3Desc: 'Verify exact row and column alignment before pasting.',
+        s4Title: 'Plain Text ready for Excel or any editor',
+        s4Desc: 'Switch between Markdown, Table Preview, and Plain Text with one click.',
+        s5Title: 'Extract just the lines you need from any image',
+        s5Desc: 'Highlight only the section you want inside an image or scan and copy it as clean Text.',
+        footer: 'SnapText · 100% local & private processing · <a href="https://github.com/sbbsergiobtc/snaptext/releases/latest" style="color:#0066d6;text-decoration:none;">Official downloads</a>'
+      }
+    };
+
+    function applyLang(lang) {
+      const l = DICT[lang] ? lang : 'es';
+      const d = DICT[l];
+      document.documentElement.lang = l;
+      document.title = d.title;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        if (d[el.dataset.i18n]) el.textContent = d[el.dataset.i18n];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        if (d[el.dataset.i18nHtml]) el.innerHTML = d[el.dataset.i18nHtml];
+      });
+      document.querySelectorAll('[data-set-lang]').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.setLang === l);
+      });
+    }
+
+    document.querySelectorAll('[data-set-lang]').forEach((btn) => {
+      btn.addEventListener('click', () => applyLang(btn.dataset.setLang));
+    });
+
+    const initial = (navigator.language || '').toLowerCase().startsWith('es') ? 'es' : 'en';
+    applyLang(initial);
+  </script>
 </body>
 </html>
