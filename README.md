@@ -10,7 +10,7 @@
   <p>
     <a href="https://github.com/sbbsergiobtc/snaptext/releases/latest"><strong>⬇️ Descargar SnapText Desktop (Windows)</strong></a>
     &nbsp;·&nbsp;
-    <a href="https://chromewebstore.google.com/detail/snaptext/fgfeiljjankikfnlbobakchiinmondja"><strong>🌐 Instalar Extensión en Chrome Web Store</strong></a>
+    <a href="https://chromewebstore.google.com/detail/snaptext/fgfeiljjankikfnlbobakchiinmondja?utm_source=github&utm_medium=readme&utm_campaign=repo_link"><strong>🌐 Instalar Extensión en Chrome Web Store</strong></a>
     &nbsp;·&nbsp;
     <a href="https://sbbsergiobtc.github.io/snaptext/"><strong>✨ Web Oficial (ES / EN)</strong></a>
   </p>
